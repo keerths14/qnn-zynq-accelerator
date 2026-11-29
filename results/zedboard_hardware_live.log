@@ -1,0 +1,62 @@
+
+======================================================================
+  QUANTIZED NEURAL NETWORK (QNN) ACCELERATOR DEMONSTRATION
+  Project  : Edge Intelligence on Zynq-7000 SoC
+  Platform : Digilent ZedBoard (XC7Z020CLG484-1)
+  Core     : ARM Cortex-A9 (ps7_cortexa9_0)
+  PL Clock : 10.0 MHz (Period: 100 ns)
+  AXI Base : 0x43C00000 (Range: 64 KB)
+  Input Win: 0x43C00400 - 0x43C0103C (3136 Bytes)
+  Network  : 784 (INT8) -> 16 (INT8 ReLU) -> 10 (INT32 Argmax)
+======================================================================
+
+[INIT] Probing QNN Accelerator on AXI4-Lite bus...
+[INIT] Read Hardware Signature: 0x514E4E31 ("QNN1") -> [PASS: IDENTIFIED]
+[INIT] Initial Status Register: 0x00000000 (Busy=0, Done=0)
+
+======================================================================
+  MODE A: RUNNING 9-SAMPLE BENCHMARK MNIST INFERENCE TEST SUITE
+======================================================================
+ Test | Expected | Predicted | Status | PL Latency | Execution Cycles
+------+----------+-----------+--------+------------+-----------------
+  #1  |    7     |     7     |  PASS  |    80 us   | 26955 cycles
+  #2  |    2     |     2     |  PASS  |    80 us   | 26884 cycles
+  #3  |    1     |     1     |  PASS  |    80 us   | 26888 cycles
+  #4  |    0     |     0     |  PASS  |    80 us   | 26886 cycles
+  #5  |    4     |     4     |  PASS  |    80 us   | 26888 cycles
+  #6  |    1     |     1     |  PASS  |    80 us   | 26888 cycles
+  #7  |    4     |     4     |  PASS  |    80 us   | 26888 cycles
+  #8  |    9     |     9     |  PASS  |    80 us   | 26888 cycles
+  #9  |    6     |     6     |  PASS  |    80 us   | 26888 cycles
+------+----------+-----------+--------+------------+-----------------
+
+======================================================================
+  MODE A RESULTS SUMMARY
+======================================================================
+ Total Vectors Tested : 9
+ Passed Predictions   : 9 / 9
+ Regression Status    : ALL TESTS PASSED [100% ACCURACY]
+ Average PS Latency   : 80 us per sample
+ Hardware Datapath    : Verified Non-Pruned 784->16->10 INT8 Pipeline
+======================================================================
+
+======================================================================
+  MODE B: DYNAMIC REAL-TIME UART INGESTION LISTENER
+======================================================================
+Ready to receive dynamic 784-byte INT8 MNIST images from host PC.
+Commands (ASCII or Framed Packet):
+  'A' or 'a' : Re-run Mode A Autonomous 9-Sample Regression Test
+  'S' or 's' : Query Hardware Signature and Status
+  'I' or 'i' : Stream 784 INT8 bytes (or packet 0xAA 0x55 + 784 bytes)
+  'H' or 'h' : Display this help message
+[READY] Listening on UART (115200 8N1)...
+
+[READY] Mode B listening...
+[READY] Mode B listening...
+[READY] Mode B listening...
+[READY] Mode B listening...
+[READY] Mode B listening...
+[READY] Mode B listening...
+[READY] Mode B listening...
+[READY] Mode B listening...
+[READY] Mode B listening...

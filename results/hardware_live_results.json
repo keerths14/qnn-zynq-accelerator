@@ -1,0 +1,83 @@
+[
+  {
+    "test_sample": 1,
+    "expected": 7,
+    "golden_prediction": 7,
+    "hardware_prediction": 7,
+    "latency_us": 80,
+    "roundtrip_ms": 128.16,
+    "status": "PASS [BIT-EXACT]"
+  },
+  {
+    "test_sample": 2,
+    "expected": 2,
+    "golden_prediction": 2,
+    "hardware_prediction": 2,
+    "latency_us": 80,
+    "roundtrip_ms": 127.97,
+    "status": "PASS [BIT-EXACT]"
+  },
+  {
+    "test_sample": 3,
+    "expected": 1,
+    "golden_prediction": 1,
+    "hardware_prediction": 1,
+    "latency_us": 80,
+    "roundtrip_ms": 128.08,
+    "status": "PASS [BIT-EXACT]"
+  },
+  {
+    "test_sample": 4,
+    "expected": 0,
+    "golden_prediction": 0,
+    "hardware_prediction": 0,
+    "latency_us": 80,
+    "roundtrip_ms": 128.41,
+    "status": "PASS [BIT-EXACT]"
+  },
+  {
+    "test_sample": 5,
+    "expected": 4,
+    "golden_prediction": 4,
+    "hardware_prediction": 4,
+    "latency_us": 80,
+    "roundtrip_ms": 128.22,
+    "status": "PASS [BIT-EXACT]"
+  },
+  {
+    "test_sample": 6,
+    "expected": 1,
+    "golden_prediction": 1,
+    "hardware_prediction": 1,
+    "latency_us": 80,
+    "roundtrip_ms": 130.16,
+    "status": "PASS [BIT-EXACT]"
+  },
+  {
+    "test_sample": 7,
+    "expected": 4,
+    "golden_prediction": 4,
+    "hardware_prediction": 4,
+    "latency_us": 80,
+    "roundtrip_ms": 128.9,
+    "status": "PASS [BIT-EXACT]"
+  },
+  {
+    "test_sample": 8,
+    "expected": 9,
+    "golden_prediction": 9,
+    "hardware_prediction": 9,
+    "latency_us": 80,
+    "roundtrip_ms": 127.95,
+    "status": "PASS [BIT-EXACT]"
+  },
+  {
+    "test_sample": 9,
+    "expected": 6,
+    "golden_prediction": 6,
+    "hardware_prediction": 6,
+    "latency_us": 80,
+    "roundtrip_ms": 128.89,
+    "status": "PASS [BIT-EXACT]"
+  }
+]
