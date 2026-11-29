@@ -6,13 +6,14 @@ This directory contains the quantized neural network model parameters and memory
 
 | File | Description |
 |---|---|
-| `w1.mem` | INT8 weight values for Layer 1 |
-| `w2.mem` | INT8 weight values for Layer 2 |
-| `b1.mem` | Bias values for Layer 1 |
-| `b2.mem` | Bias values for Layer 2 |
-| `generate_mem_files.py` | Script for generating model memory initialization files |
-| `QNN_INT8_WEIGHTS.npz` | Quantized model weights archive |
+| `b1.mem` | Bias initialization data for Layer 1 |
+| `b2.mem` | Bias initialization data for Layer 2 |
+| `generate_mem_files.py` | Python script for generating model memory initialization files |
+| `input.mem` | Input data initialization file |
+| `QNN_INT8_WEIGHTS.npz` | Quantized neural network weights archive |
 | `QNN_RTL_GOLDEN_VECTORS.npz` | Golden vectors used for RTL validation |
+| `w1.mem` | Weight initialization data for Layer 1 |
+| `w2.mem` | Weight initialization data for Layer 2 |
 
 ## Model Architecture
 
@@ -26,6 +27,9 @@ The model is a two-layer fully connected network:
 
 The memory initialization files provide the parameters used by the RTL implementation.
 
+## Usage
+
+These model files are used by the Verilog modules in the [`rtl`](../rtl/) directory for neural network inference and by the testbench for validating the accelerator's predictions against the reference outputs.
+
 ---
 
-These files are used in conjunction with the hardware modules in [`rtl`](../rtl/).
